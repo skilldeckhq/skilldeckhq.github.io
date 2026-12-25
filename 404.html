@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillDeck has moved</title>
+<link rel="canonical" href="https://skilldeck.skilldeckhq.workers.dev/">
+<meta http-equiv="refresh" content="3; url=https://skilldeck.skilldeckhq.workers.dev/">
+<style>body{margin:0;background:#050507;color:#fff;font:18px/1.5 system-ui,sans-serif;padding:15vh 24px;text-align:center}a{color:#aebcff}</style>
+</head>
+<body>
+<h1>SkillDeck has moved</h1>
+<p><a href="https://skilldeck.skilldeckhq.workers.dev/">Go to the new page</a></p>
+<script>
+// erase the old saved copy on this device, then move on
+(async () => {
+  try { for (const k of await caches.keys()) if (k.startsWith('skilldeck-')) await caches.delete(k); } catch {}
+  try { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); } catch {}
+  location.replace('https://skilldeck.skilldeckhq.workers.dev/');
+})();
+</script>
+</body>
+</html>
